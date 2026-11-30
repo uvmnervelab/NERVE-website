@@ -181,6 +181,107 @@
   weight: 52
   author_keys: ["Saranam, Yashita"]
 
+- id: ra-gwen-roundy
+  name: Gwen Roundy
+  role: Research Assistant
+  title: [Research Assistant]
+  avatar: /assets/people/gwen.png
+  linkedin: https://www.linkedin.com/in/gwenyth-roundy-77b1b2248/
+  weight: 53
+  author_keys: ["Roundy, Gwen"]
+
+- id: ra-rylee-masson
+  name: Rylee Masson
+  role: Research Assistant
+  title: [Research Assistant]
+  avatar: /assets/people/rylee.jpg
+  weight: 54
+  author_keys: ["Masson, Rylee"]
+
+- id: abcd-sofia-lorzon
+  name: Sofia Lorzon
+  role: Research Assistant
+  title: [Research Coordinator, ABCD]
+  email: sofia.lorzon@uvm.edu
+  weight: 55
+
+- id: abcd-taylor-amano
+  name: Taylor Amano
+  role: Research Assistant
+  title: [Research Assistant, ABCD]
+  email: taylor.amano@uvm.edu
+  weight: 56
+
+- id: abcd-elnur-delahmetovic
+  name: Elnur Delahmetovic
+  role: Research Assistant
+  title: [Research Assistant, ABCD]
+  email: elnur.delahmetovic@uvm.edu
+  weight: 57
+
+- id: hbcd-sherry-degray
+  name: Sherry DeGray
+  role: Research Assistant
+  title: [Research Specialist, HBCD]
+  email: sherry.degray@uvm.edu
+  weight: 58
+
+- id: hbcd-annie-wernhoff
+  name: Annie Wernhoff
+  role: Research Assistant
+  title: [Research Assistant, HBCD]
+  email: annie.wernhoff@uvm.edu
+  weight: 59
+
+- id: hbcd-ariana-lewis
+  name: Ariana Lewis
+  role: Research Assistant
+  title: [Research Assistant, HBCD]
+  email: ariana.lewis@uvm.edu
+  weight: 60
+
+- id: hbcd-grace-kenney
+  name: Grace Kenney
+  role: Research Assistant
+  title: [Research Specialist, HBCD]
+  email: grace.kenney@uvm.edu
+  weight: 61
+
+- id: hbcd-jayden-mcgreer
+  name: Jayden McGreer
+  role: Research Assistant
+  title: [Research Assistant, HBCD]
+  email: jayden.mcgreer@uvm.edu
+  weight: 62
+
+- id: hbcd-maddy-hayes
+  name: Maddy Hayes
+  role: Research Assistant
+  title: [Research Assistant, HBCD]
+  email: maddy.hayes@uvm.edu
+  weight: 63
+
+- id: hbcd-natalie-dueltgen
+  name: Natalie Dueltgen
+  role: Research Assistant
+  title: [Research Assistant, HBCD]
+  email: natalie.dueltgen@uvm.edu
+  weight: 64
+
+- id: hbcd-rachel-owen
+  name: Rachel Owen
+  role: Research Assistant
+  title: [Research Coordinator, HBCD]
+  email: rachel.owen@uvm.edu
+  weight: 65
+
+- id: hbcd-nicole-kuras
+  name: Nicole Kuras
+  role: Research Assistant
+  title: [Research Assistant, HBCD]
+  email: nicole.kuras@uvm.edu
+  weight: 66
+
 
 - id: alum-griffin-curtin
   name: Griffin Curtin
