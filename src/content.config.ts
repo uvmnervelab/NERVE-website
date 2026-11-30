@@ -8,6 +8,7 @@ const publications = defineCollection({
     authors: z.array(z.string()),
     year: z.number(),
     month: z.number().min(1).max(12).optional(),
+    date: z.coerce.date().optional(), // earliest online availability (pubman); preferred for sorting
     venue: z.string(),
     type: z.enum(['paper', 'book', 'patent', 'software']).default('paper'),
     cover: image().optional(),
@@ -67,12 +68,14 @@ const team = defineCollection({
       'Professor',
       'Associate Professor',
       'Assistant Professor',
+      'Faculty Scientist',
       'Postdoc',
       'Research Assistant',
+      'Research Scientist',
       'PhD Student',
       'Master Student',
       'Undergraduate',
-      'Alumni'
+      'Alumni',
     ]),
     title: z.array(z.string()).optional(), // For specific academic titles like "Academician", "Changjiang Scholar"
     avatar: z.string().optional(), // public path, e.g. /assets/people/tony.jpg (omit for Alumni)

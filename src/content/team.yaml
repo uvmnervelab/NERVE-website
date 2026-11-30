@@ -6,7 +6,8 @@
 # Required: id, name, role, avatar. Everything else is optional.
 #
 #   role:        one of Principal Investigator | Professor | Associate Professor |
-#                Assistant Professor | Postdoc | Research Assistant | PhD Student |
+#                Assistant Professor | Faculty Scientist | Postdoc |
+#                Research Scientist | Research Assistant | PhD Student |
 #                Master Student | Undergraduate | Alumni
 #   title:       list of badge labels shown on the card, e.g. [Postdoc]
 #   avatar:      put the image in public/assets/people/ and point to it here
@@ -37,8 +38,8 @@
 
 - id: pi-alexi-potter
   name: Alexi Potter
-  role: Associate Professor
-  title: [Associate Professor]
+  role: Professor
+  title: [Professor]
   avatar: /assets/people/alexi.jpg
   website: https://www.uvm.edu/cas/psychology/profiles/alexandra-potter-behavior-therapy-and-psychotherapy
   weight: 2
@@ -80,11 +81,11 @@
   weight: 13
   author_keys: ["Cioffredi, Leigh-Anne", "Cioffredi, L. A."]
 
-- id: postdoc-anthony-juliano
+- id: faculty-anthony-juliano
   name: Anthony Juliano
-  role: Postdoc
-  title: [Postdoc]
-  avatar: /assets/people/anthony.webp
+  role: Faculty Scientist
+  title: [Faculty Scientist]
+  avatar: /assets/people/anthony.jpg
   weight: 20
   author_keys: ["Juliano, Anthony", "Juliano, Anthony C.", "Juliano, Anthony C", "Juliano, A."]
 
@@ -95,7 +96,7 @@
   avatar: /assets/people/hannah.jpg
   linkedin: https://www.linkedin.com/in/hannah-morgan-ph-d-262683358/
   weight: 21
-  author_keys: ["Morgan, Hannah"]
+  author_keys: ["Morgan, Hannah", "Morgan, Hannah L."]
 
 - id: postdoc-mckinney-pitts
   name: McKinney Pitts
@@ -114,7 +115,7 @@
   website: https://ajbarrows.github.io
   linkedin: https://www.linkedin.com/in/ajbarrows/
   weight: 23
-  author_keys: ["Barrows, Anthony", "Barrows, A."]
+  author_keys: ["Barrows, Anthony", "Barrows, A.", "Barrows A", "Barrows, Anthony J."]
 
 - id: phd-michele-day
   name: Michèle Day
@@ -145,8 +146,8 @@
 
 - id: staff-dk-yuan
   name: DK Yuan
-  role: Research Assistant
-  title: [Research Scientist]
+  role: Research Scientist
+  title: [MRI Researcher/Analyst]
   avatar: /assets/people/dk.jpg
   linkedin: https://www.linkedin.com/in/dekang-yuan-b09076b0/
   weight: 40
@@ -179,6 +180,107 @@
   avatar: /assets/people/yashita.jpg
   weight: 52
   author_keys: ["Saranam, Yashita"]
+
+- id: ra-gwen-roundy
+  name: Gwen Roundy
+  role: Research Assistant
+  title: [Research Assistant]
+  avatar: /assets/people/gwen.png
+  linkedin: https://www.linkedin.com/in/gwenyth-roundy-77b1b2248/
+  weight: 53
+  author_keys: ["Roundy, Gwen"]
+
+- id: ra-rylee-masson
+  name: Rylee Masson
+  role: Research Assistant
+  title: [Research Assistant]
+  avatar: /assets/people/rylee.jpg
+  weight: 54
+  author_keys: ["Masson, Rylee"]
+
+- id: abcd-sofia-lorzon
+  name: Sofia Lorzon
+  role: Research Assistant
+  title: [Research Coordinator, ABCD]
+  email: sofia.lorzon@uvm.edu
+  weight: 55
+
+- id: abcd-taylor-amano
+  name: Taylor Amano
+  role: Research Assistant
+  title: [Research Assistant, ABCD]
+  email: taylor.amano@uvm.edu
+  weight: 56
+
+- id: abcd-elnur-delahmetovic
+  name: Elnur Delahmetovic
+  role: Research Assistant
+  title: [Research Assistant, ABCD]
+  email: elnur.delahmetovic@uvm.edu
+  weight: 57
+
+- id: hbcd-sherry-degray
+  name: Sherry DeGray
+  role: Research Assistant
+  title: [Research Specialist, HBCD]
+  email: sherry.degray@uvm.edu
+  weight: 58
+
+- id: hbcd-annie-wernhoff
+  name: Annie Wernhoff
+  role: Research Assistant
+  title: [Research Assistant, HBCD]
+  email: annie.wernhoff@uvm.edu
+  weight: 59
+
+- id: hbcd-ariana-lewis
+  name: Ariana Lewis
+  role: Research Assistant
+  title: [Research Assistant, HBCD]
+  email: ariana.lewis@uvm.edu
+  weight: 60
+
+- id: hbcd-grace-kenney
+  name: Grace Kenney
+  role: Research Assistant
+  title: [Research Specialist, HBCD]
+  email: grace.kenney@uvm.edu
+  weight: 61
+
+- id: hbcd-jayden-mcgreer
+  name: Jayden McGreer
+  role: Research Assistant
+  title: [Research Assistant, HBCD]
+  email: jayden.mcgreer@uvm.edu
+  weight: 62
+
+- id: hbcd-maddy-hayes
+  name: Maddy Hayes
+  role: Research Assistant
+  title: [Research Assistant, HBCD]
+  email: maddy.hayes@uvm.edu
+  weight: 63
+
+- id: hbcd-natalie-dueltgen
+  name: Natalie Dueltgen
+  role: Research Assistant
+  title: [Research Assistant, HBCD]
+  email: natalie.dueltgen@uvm.edu
+  weight: 64
+
+- id: hbcd-rachel-owen
+  name: Rachel Owen
+  role: Research Assistant
+  title: [Research Coordinator, HBCD]
+  email: rachel.owen@uvm.edu
+  weight: 65
+
+- id: hbcd-nicole-kuras
+  name: Nicole Kuras
+  role: Research Assistant
+  title: [Research Assistant, HBCD]
+  email: nicole.kuras@uvm.edu
+  weight: 66
 
 
 - id: alum-griffin-curtin
