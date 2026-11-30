@@ -257,6 +257,8 @@
 - id: hbcd-maddy-hayes
   name: Maddy Hayes
   role: Research Assistant
+  avatar: /assets/people/maddy.jpg
+  linkedin: http://www.linkedin.com/in/maddy-hayes-7089ba253
   title: [Research Assistant, HBCD]
   email: maddy.hayes@uvm.edu
   weight: 63
