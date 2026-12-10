@@ -12,6 +12,14 @@
 #   url: (media only) link to the original article.
 # =============================================================================
 
+- id: 2026-12-morgan-biopsychiatry
+  title: "Prenatal Depression and the Infant Brain"
+  date: 2026-12-10
+  summary: "In this episode of The Biological Psychiatry Podcast, Dr. Elvisha Dhamala sits down with Dr. Hannah Morgan from the University of Vermont Larner College of Medicine to discuss her recent paper published in Biological Psychiatry: Global Open Science."
+  url: "https://thebiologicalpsychiatrypodcast.riverside.com/e/prenatal-depression-and-the-infant-brain"
+  type: media
+  outlet: Biological Psychiatry
+
 - id: 2026-05-oconnor-medicalxpress
   title: "Case of mistaken patterns: Slow brain development linked to ADHD for years might just be sex differences"
   date: 2026-05-26
